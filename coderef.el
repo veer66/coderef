@@ -44,7 +44,8 @@
 (defun coderef ()
   "Copy reference to the current region or file"
   (interactive)
-  (let ((prompt (concat (if (use-region-p)
+  (let ((prompt (concat "@"
+			(if (use-region-p)
 			    (concat (coderef--get-file-path)
 				    " "
 				    (coderef--get-region-ref))
