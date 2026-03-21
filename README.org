@@ -1,7 +1,7 @@
 #+TITLE: coderef
 
-coderef is a tool for copying a reference to a file (e.g., @README.org;) or
-a region (e.g., @README.org lines 5 to 8;) to the clipboard, which can then be
+coderef is a tool for copying a reference to a file (e.g., **@README.org;**) or
+a region (e.g., **@README.org lines 5 to 8;**) to the clipboard, which can then be
 used to communicate with both people and agentic AI.
 
 * Installation
