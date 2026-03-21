@@ -14,7 +14,7 @@ used to communicate with both people and agentic AI.
 
 * Usage
 ** File
-Open a file in a project then #+BEGIN_SRC M-x coderef #+END_SRC
+Open a file in a project then ~M-x coderef~.
 
 ** Region
-Mark a region then #+BEGIN_SRC M-x coderef #+END_SRC
+Mark a region then ~M-x coderef~.
