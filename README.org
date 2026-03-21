@@ -7,7 +7,7 @@ used to communicate with both people and agentic AI.
 * Installation
 ** use-package
 
-#begin-sr emacs-lisp
+#begin-src emacs-lisp
 (use-package coderef
   :vc (:url "https://codeberg.org/veer66/coderef" :rev :newest))
 #end-src
