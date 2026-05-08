@@ -36,9 +36,11 @@
 		      (project-root (project-current))))
 
 (defun coderef--get-region-ref ()
-  (format "lines %d to %d"
-	  (line-number-at-pos (region-beginning))
-	  (line-number-at-pos (region-end))))
+  (let ((first-line (line-number-at-pos (region-beginning)))
+	(last-line (line-number-at-pos (1- (region-end)))))
+    (if (= first-line last-line)
+	(format "line %d" first-line)
+	(format "lines %d to %d" first-line last-line))))
 
 ;;;###autoload
 (defun coderef ()
